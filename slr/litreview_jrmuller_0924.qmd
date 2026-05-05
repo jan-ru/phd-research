@@ -1,0 +1,615 @@
+---
+documentclass: article
+---
+
+<!--
+# Introduction {.unnumbered}
+
+"Sixty-five papers were selected and evaluated against four research questions. The results indicate the existence of a reasonable body of work conducted in this specific area, but not a full maturity.
+
+Research on user interaction (Hadasch, 2016)
+
+Research on languages (expressiveness) themselves
+
+Research on appliations (emergency response, Bevilacqua, 2012)
+
+[05/10/2023] Examples of SLR 
+
+Looking in my Zotero "systematic literature review", result in 7 hits:
+- The first is @kitchenhamGuidelinesPerformingSystematic2007 and there is a duplicate @keeleGuidelinesPerformingSystematic2007.
+- Second there are 3 SLR's where Van Looy is co-author (@moreno-montesdeocaSystematicLiteratureReview2015, @prodanovaHowBeneficialSocial2019, @ahmadBusinessProcessManagement2020).
+- There is 1 SLR about BPMN extensions (@zarourSystematicLiteratureReview2019)
+- Finally, there is one SLR about Open Science (@VICENTESAEZ2018428) which is not relevant to BP4RC.
+-->
+
+# Introduction {#sec-introduction}
+
+In the context of the DBA program at Vlerick Business School a literature review is one of two deliverables of year two. The research topic is "BPM for regulatory compliance". The goal of this review is to get an overview of relevant literature. The type of literature review is a systematic literature review (SLR). The SLR has been performed following the steps prescribed by Kitchenham and Charters @kitchenhamGuidelinesPerformingSystematic2007.
+
+<!--
+This @sec-introduction states the main research question, three subquestions and provides for a definition of the central concepts.
+
+@sec-review-plan is about the planning of the research. It describes the databases that were searched, the search terms used, the criteria for selecting articles and how the bibliographic data and the articles have been obtained.  
+
+@sec-review-execution concerns the execution of the research. It describes the studies found, which studies have been selected, how the quality of the studies has been assessed, how the data was collected and a synthesis of the data. 
+
+@sec-review-reporting concerns the reporting of the research. It describes how the results of this study will be shared, limitations of the study and possibilities for further research suggesting possible improvements.
+-->
+
+The research question (RQ) and the three supporting sub-questions (SQ) that are addressed in this literature review are:
+
+RQ: What are approaches for aligning business processes with regulatory requirements to achieve regulatory compliance by design?
+
+SQ1: How can businesses identify relevant regulatory requirements? 
+
+SQ2: How can businesses analyze which business processes are affected by changes in regulatory requirements?  
+
+SQ3: How can businesses integrate compliance requirements into business process design?  
+
+<!--
+SQ-4: How can businesses ensure compliance throughout the lifecycle of the impacted business processes? Comment: taken out as answering this sub-question does not help answering the main research question.
+-->
+
+The focus of this review is specifically the first question (RQ). The following is the research question repeated whereby the central terms and and concepts in this review are boxed: What are approaches for aligning \fbox{business processes} with \fbox{regulatory requirements} to achieve regulatory \fbox{compliance by design}?
+
+# Background
+
+## Definitions {#sec-definitions}
+
+<p style="padding: 10px; border: 2px solid red;">compliance by design</p>
+  
+A definition of the three central concepts:
+
+Business process management (BPM) is a defined as all activities performed by businesses to discover, model, automate, analyze, measure, improve and optimize business processes [@liuStaticCompliancecheckingFramework2007]. A business process coordinates the behavior of people, systems, information and things to produce business outcomes in support of a business strategy. Processes can be structured and repeatable, or unstructured and variable.
+
+Regulatory compliance is defined as ensuring that business processes, operations, and practices are in accordance with a prescribed and/or agreed set of norms. These compliance requirements may stem from legislature and regulatory bodies (e.g., Sarbanes-Oxley, Basel II, HIPAA), standards and codes of practice (e.g., SCOR, ISO9000), and also business partner contracts (@hashmiEvaluatingBusinessProcess2015).
+
+Compliance by design refers to approaches and methodologies where compliance requirements are integrated into business process models and enterprise applications from the very beginning [@sadiqManagingRegulatoryCompliance2010]. This concept emphasizes embedding compliance within the fabric of business practices rather than treating it as a separate or after-the-fact activity [@lohmannComplianceDesignArtifactcentric2013].
+
+# Methodology {#sec-methodology}
+
+![SLR Methodology](/static/slr_method.jpg){#fig-method height="100%" width="100%"}
+
+## Review plan {#sec-review-plan}
+
+An initial set of databases was selected to perform the literature search on. Both commercial and open access databases have been selected.
+
+\fontsize{8}{9}\selectfont
+
+1. Web of Science (WoS), Publisher: [Clarivate](https://www-webofscience-com)
+1. ScienceDirect (SD), Publisher: [Elsevier](https://www-sciencedirect-com)
+1. SSNR, Publisher: [Elsevier](https://www.ssrn.com/)
+1. arXiv, Publisher: [cs](https://arxiv.org/search/cs)
+1. dblp, Publisher: [dblp](https://dblp.org/)
+1. Zenodo, Publisher: [Zenodo](https://zenodo.org)
+
+\fontsize{10}{12}\selectfont
+
+As a test we performed some initial searches. The results of the initial searches was reviewed. SSNR and Zenodo yielded few results as compared to the other databases. The selection of databases was reduced to WoS, SD, SSNR, ArXiv and dblp.
+
+The initial search terms have been formulated as follows:
+
+\fontsize{8}{9}\selectfont
+
+1. ("business process management" or BPM) and "regulatory compliance"
+2. ("business process management" or BPM) and "legal compliance"
+3. ("business process management" or BPM) and "compliance"
+4. "business process management" and ("regulation" or "regulatory")
+5. "business process *engineering" and "compliance"
+6. "business process *engineering" and ("regulation" or "regulatory")
+
+\fontsize{10}{12}\selectfont
+
+Here too a test has been performed using the search terms. It was found that the combination of "business process management" with "regulatory compliance" or "legal compliance" yielded few results. Consequently, 1 and 2 were skipped. We searched for "business process management" and "compliance" which includes both "regulatory compliance" and "legal compliance".
+
+## Study selection criteria {#sec-study-selection-criteria}
+
+The quality of an article is assessed on the basis of the 4 criteria(QA1 through QA4). The criteria are equally weighted. An article is assigned 1 point for every QA criterium that is met. An article will thus get score of 0 through 4. Other metrics like author h-index and journal impact factor will not be considered in the selection process. 
+
+\fontsize{8}{9}\selectfont
+
+| criteria   | code | descriptions                                               |
+|------------|------|------------------------------------------------------------|
+| inclusion  | IC1  | the title, abstract and full text are in english           |
+|            | IC2  | the publication is dated between 2000 and 2024             |
+|            |      |                                                            |
+| exclusion  | EC1  | the reference is to a book(chapter)                        |
+|            | EC2  | the article has been retracted                             |
+|            | EC3  | the type of article is a conference paper or a preprint    |
+|            | EC4  | a search term has a different meaning                      |
+|            | EC5  | the application relates to a specific sector               |
+|            |      |                                                            |
+| quality    | QA1  | the article is a peer-reviewed journal article             |
+|            | QA2  | the article appeared in one of the legible [journals](#appendix-b)|
+
+: Study selection criteria {#tbl-selection-criteria}
+
+\fontsize{10}{12}\selectfont
+
+The initial 6 data sources have been reduced to 4 (excluding Zenodo). For the remaining 5 datasources queries will be formulated for each data source. The resulting records found will be listed in and excel file "slr_logbook.xlsx".
+
+## Review execution {#sec-review-execution}
+
+### Research identification
+
+{{< include /figures/slr_flowdiagram.qmd >}}
+
+### Selection of studies
+
+The initial searches were done on all database fields. The search was subsequently made more specific by searching titles and abstracts. Lastly we searched titles, abstracts and keywords.
+
+The WoS search yielded 29 hits. Excluding 4 articles with BPM in the title where BPM has a different meaning than "Business Process Management". For example where BPM is an abbreviation of "Biodiesel Particulate Matter". Excluding 1 article as it is a double, also ocuring in the dblp search.
+<!--
+**The ACM search ...**
+-->
+The SD search yielded 7 hits. On the basis of article type (1 book chapter and 1 short communication) we have excluded two articles. An additional article was excluded as the title referred to "Business Process Management Map", which is a different concept. 
+
+The SSRN search yielded 2 results, both excluded as they are preprints.
+
+The arXiv search yielded 0 records when looking for articles with "Business Process Management" or BPM in the title field. Two records where found on the basis of abstract and keyword matches. All the same these records have been subsequently excluded when the exclusion criteria have been applied.
+
+The dblp search yielded 41 records, including 2 books and 35 conference papers. After exclusion 4 records remain, 3 journal articles and one PhD thesis. For the next step, the abstract scan, the thesis has been replaced by a journal article by the same author about the same topic.
+
+The Zenodo search yielded 0 records when looking for articles with "Business Process Management" or BPM in the title field. <!-- Four records where found on the basis of abstract and keyword matches. All the same these records have been subsequently excluded when the exclusion criteria have been applied. -->
+
+Six additional records have been included identified via different sources: 4 journal articles, 1 PhD thesis and 1 conference paper. <!-- Here too, for the next step in the process the thesis has been replaced by a journal article by the same author about the same topic. -->
+
+The abstracts of the remaining 21 articles are listed in "Abstracts", ....
+
+For the final list we have considered {{<var literature.fulltexts_included>}} articles, see: @tbl-files.
+
+### Data collection
+
+The output of each query has either been a bib file or a ris file. All bib files have been converted to ris files. The mapping of bibliographic elements to the ris fields differs per data sources. A script has been written to get to a uniform ris-format. 
+
+The open access databases do not contain the full text articles if the articles are not open access. DBLP also doesn't contain abstracts. The absence of full text articles or abstracts is explained by constraints imposed by copyrights.
+
+The excel file containing the article lists has been stored on zenodo for future reference ([zenodo 10795823](https://zenodo.org/records/10795823)).
+
+Synthesis of extracted data
+
+\fontsize{8}{9}\selectfont
+
+| Category                        |Count| Studies (First Author - Year) |
+|---------------------------------|:---:|-------------------------------|
+| Systematic Literature Review    | 5 |Hashmi, 2018 @hashmiAreWeDone2018, Amantea, 2018, Viriyasitavat, 2023 @viriyasitavatBlockchainasaServiceBusinessProcess2023, Ly, 2015 @lyComplianceMonitoringBusiness2015, Sackmann, 2018 @DBLP:conf/bpm/SackmannKS18    |
+| Design Science Research         | 5 |Elgammal, 2014 @elgammalBusinessProcessCompliance2014, Awad, 2010 @DBLP:phd/de/Awad2010, Vanderfeesten - 2011 @vanderfeestenProductbasedWorkflowSupport2011, Lohmann, 2013 @lohmannComplianceDesignArtifactcentric2013, Kir, 2021 @kirKnowledgeintensiveAdaptiveBusiness2021   |
+| Conceptual/Theoretical          | 5 |Ramezani, 2011 @ramezaniSeparatingComplianceManagement2011, Viriyasitavat, 2020 @viriyasitavatBlockchainbasedBusinessProcess2020, Mendling, 2018 @mendlingBlockchainsBusinessProcess2018, Bernardo Junior, 2023 @bernardojuniorAgileBusinessProcess2023, Governatori, 2022 |
+| Comparative Analysis            | 3 |Hashmi, 2018 @hashmiAreWeDone2018, Zasada, 2023 @zasadaEvaluationComplianceRule2023, Koncevics, 2017 @DBLP:journals/rigaacs/KoncevicsPGDBA17 |
+| Case Study                      | 2 |Corsius, 2021 @corsiusRegelSpraakCNLExecutable2021, Bevilacqua, 2012 @bevilacquaBusinessProcessReengineering2012                              |
+| Experimental Study              | 2 |Hadasch, 2016 @hadaschInfluenceDirectiveExplanations2016, van der Aa, 2017 @vanderaaComparingTextualDescriptions2017                         |
+| Viewpoint/Perspective Paper     | 2 |Van Der Aalst, 2018 @vanderaalstSpreadsheetsBusinessProcess2018, Mendling - 2018 @mendlingBlockchainsBusinessProcess2018                     |
+| Methodological Research         | 1 |Amantea, 2022 @amanteaBusinessProcessModelling2022                                                                                           |
+| Descriptive/Qualitative Study   | 1 |Holzmüller-Laue, 2014 @holzmuller-laueImprovedComplianceBPMDriven2014                                                                        |
+
+: Studies by type (n=26) {tbl-colwidths="[30,5,65]"}
+
+\fontsize{10}{12}\selectfont
+
+<!--Relevant literature and identify topics listed as possibilities for future -->
+
+8-12 years ago: the two oldest papers in the dataset are @vanderfeestenProductbasedWorkflowSupport2011 and @hadaschInfluenceDirectiveExplanations2016. The article of Irene Vanderfeesten is on the subject of her PhD thesis (@vanderfeesten2011product). It describes the concept of a Product Data Model which, in workflow systems, can be compared to a Bill of Material in manufacturing systems. The article doesn't mention future research but does mention collaboration with industrial partners to incorporate a PDM in a commercial tool. The Hadasch paper is a quantitive study about users' process compliance as a function of process explanations either in textual or diagram format (DE/DDE). Broadly stated, the paper concludes that the better explanations result in better compliance. Other than a recommendation that the findings of the paper be leveraged in future research, there is no specific guidance about future research.
+
+4-8 years ago: the four papers published in the 2016-2019 timeslot are @vanderaalstSpreadsheetsBusinessProcess2018, @hashmi2017norms, @hashmiAreWeDone2018 and @vanderaaComparingTextualDescriptions2017. The van der Aalst paper compares and contrasts spreadsheet technology with process mining technology. It mentions checking for compliance as the activity whereby a process as run in reality is compared to a normative model. The article mentions future process mining research should be about automatically improving processes by changing underlying process models. The first Hashmi paper compares six Compliance Modeling Frameworks (CMFs). There are two pointers to future research directions. 1) Studying the formal semantics of the norms modeling languages. 2) Studying the useability of the norms modeling constructs in practice. The second Hashmi paper is a SLR where 79 papers were included in the study. The study provides a comprehensive overview of the attributes of compliance in BPM. There is a general direction for future research given: to improve modeling languages to take into account all compliance requirements.
+The article by van der Aa et al. is about the possible divergence of process descriptions and graphical process models. A quantitive analysis is performed on 53 real-life model-text pairs. One of the suggested future research directions is to also capture process information in other formats. Among the examples given of such other formats are rules and regulations.
+
+0-4 years ago: the three most recent papers in the set are the papers  and @kirKnowledgeintensiveAdaptiveBusiness2021, @bernardojuniorAgileBusinessProcess2023 and @viriyasitavatBlockchainasaServiceBusinessProcess2023. The Kir paper introduces *agile*BPM, a modeling methodology. The main differentiator is that next to control flow *agile*BPM also captures knowledge, rules and goals. A prototype of the system is compared to other similar systems (ADEPT, SmartPM, Planlets, Go4Flex). The paper doesn't mention future research. The Bernardo paper includes a SLR, interviews and expert consultations. Agile BPM is defined. Future research is suggested to be on practices necessary for empirical application of BPM in organizations. The Viriyasitavat article is a SLR on the use of blockchain technology for business process compliance. The paper argues that blockchain technologies can and are applied for business process compliance. Existing work has a focus on technical implementation of the functionalities of traditional BPM systems. However the use of blockchain technologies also allows for new functionalities. The further research section specifically mentions organizational and legal aspects. 
+
+\fontsize{8}{9}\selectfont
+
+|  | Year |Article       | Alignment Concepts             | Future Research     |
+|--|------|--------------|------------------------------- |---------------------|
+| 1| 2011 |Vanderfeesten et al.|ProductData Model         | N                   |
+| 2| 2016 |Hadasch et al.   |(Diagram)Descriptive Explanations  | N             |
+| 3| 2017 |Van der Aa et al.| Consistency between representation| Y (specific)  |
+| 4| 2018 |Van Der Aalst  |Prescriptive Analytics         | Y (general)         |
+| 5| 2018 |Hashmi et al.  |Compliance Modeling Frameworks   | Y (specific)      |
+| 6| 2018 |Hashmi et al.  |Compliance Modeling Languages    | Y (general)       |
+| 7| 2021 |Kir et al.     |Context Awareness / Norm adoption| N                 |
+| 8| 2023 |Viriyasitavat et al.  |Blockchain              | Y (general)         |
+| 9| 2023 |Bernardo Junior et al.|      -                 | Y (general)         |
+
+: Relevance to research question {#tbl-relevance-to-research-question}
+
+\fontsize{10}{12}\selectfont
+
+All papers mention approaches for alignment of business processes with regulatory requirements except the Bernardo Junior paper about agile BPM. 
+
+From these 9 papers reviewed, 6 mention future research directions. Two papers mention specific future research topic, for example around "consistency between different process representations" and "the useability of norm modelling constructs".  
+
+Refer to Zenodo maybe footnote? [DOI](https://doi.org/10.5281/zenodo.13731940) 
+
+@curtain2023QualCoder
+
+\fontsize{8}{9}\selectfont
+
+| Study (First Author - Year) | Primary Classification   | Case Study Element                                                 |
+|-----------------------------|--------------------------|--------------------------------------------------------------------|
+| Corsius - 2021        | Practice-Oriented Case Study   | Primary focus - Dutch Tax Administration                           |
+| Bevilacqua - 2012     | Case Study   | Primary focus - Emergency management in Falconara Marittima Municipality             |
+| Elgammal - 2014       | Design Science Research        | Validation through case studies in e-business and banking domains  |
+| Governatori - 2022    | Methodological Research        | Applied to Hospital at Home (HaH) service case                     |
+| Holzmüller-Laue - 2014| Descriptive/Qualitative Study  | Application example in laboratory settings                         |
+| Lohmann - 2013        | Conceptual/Theoretical         | Running example of an insurance claim handling process             |
+| Raucci - 2020         | Design Science Research        | Applied to a banking process for providing investment services     |
+| Ly - 2015             | Systematic Literature Review   | Framework applied to analyze three tools on two real-world datasets|
+
+: Studies containing a case (n=8) {tbl-colwidths="[35,35,60]"}
+
+\fontsize{10}{12}\selectfont
+
+Topics I can write AECEC (Assertion, Evidence, Commentary, Evidence, Commentary) about
+
+Hashmi says [-@hashmi2017norms]
+
+Bevilacqua @bevilacquaBusinessProcessReengineering2012 : Case study, that is examining and analyzing a specific real-world case about emergency management procedures in detail, describing the as-is and the to-be situation. The the modeling technique (IDEF0) is used. The article explains how drafting external emergy plans is complex, amongst others because of the various parties involved. <!-- @code: Collaborative BPM --> The emergency plan is reviewed, tested and updated at least every three years. <!-- @code Agile / Flexible -->
+
+Amantea @amanteaBusinessProcessModelling2022 : The study describes a methodology for modelling business processes and checking regulatory compliance. The methodology is applied in a real world case study in the healthcare sector. It uses methods and tools like BPMN, LegalRuleML en Defeasible Deontic Logic. 
+
+Corsius @corsiusRegelSpraakCNLExecutable2021 : Case study describing the use of a specific tool (RegelSpraak, a CNL) within a specific organization (de Belastingdienst). The focus is on the real-world organizational context, it's not a purely technical description.
+
+Holzmüller-Laue et al. @holzmuller-laueImprovedComplianceBPMDriven2014 : Case study on the benefit of BPM driven workflow automation in a laboratory setting, focussing on the integration with the Lab information management system.
+
+<!-- one or two lines on what the paper is about
+
+- Bernado @bernardojuniorAgileBusinessProcess2023 : Mixed method study using, among others, a literature review and expert interviews with the objective of developing a scientific definition for Agile Business Process Management (Agile BPM).
+
+- Awad @DBLP:phd/de/Awad2010 : Design science study where a new artefact is developed, BPMN-Q, which is used to model compliance rules. The artefact is implemented with the Oryx modelling tool.
+
+- Elgammal @elgammalBusinessProcessCompliance2014 : Design science study where a new artefact is developed, the Compliance Request Language. The resulting framework covers both design-time verification and runtime monitoring approaches. Mappings are developed from CRL to TLT (design-time) and from CRL to BPath (runtime).
+
+- Kir and Erdogan @kirKnowledgeintensiveAdaptiveBusiness2021 : Design science research whereby a new artefact, the agileBPM framework, is developed. The paper combines ideas from business process management, multi-agent systems and knowledge management. A prototype is build and tested for comparison with alternative approaches.
+
+- Hadasch et al. @hadaschInfluenceDirectiveExplanations2016 : Testing Directive Explanations (DDE, TDE) on 220 subjects (2 groups) to determine degree of compliance (dependent variable). 
+
+- Hashmi et al. @hashmiLegalComplianceDesign :
+- Hashmi et al. @hashmiAreWeDone2018 :
+- Lohmann @lohmannComplianceDesignArtifactcentric2013 :
+- Mendling et al. @mendlingBlockchainsBusinessProcess2018 :
+- Ly et al. @lyComplianceMonitoringBusiness2015 :
+- Ramezani @ramezaniSeparatingComplianceManagement2011 :
+- Raucci et al. @raucciBPMPerspectivesSupport2020 :
+- Sackman et al. @DBLP:conf/bpm/SackmannKS18 : 
+- Van der Aa @vanderaaComparingTextualDescriptions2017 :
+- Van der Aalst @vanderaalstSpreadsheetsBusinessProcess2018 :
+- Vanderfeesten @vanderfeestenProductbasedWorkflowSupport2011 :
+- Viriyasitavat @viriyasitavatBlockchainasaServiceBusinessProcess2023 :
+- Viriyasitavat @viriyasitavatBlockchainbasedBusinessProcess2020 :
+- Vo et al. @voRecognizingSplittingConditional2021 :
+
+theme  : 
+subject: 
+A, E, C, E, C: Assertion, Evidence, Commentary, Evidence, Commentary
+
+ref: https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/the-evidence-cycle
+-->
+
+# Findings
+
+**What's been done, What's been found, What does is it mean, What do we know**
+
+BPM and compliance mentioned together
+
+legal compliance about regulatory compliance Hashmi, Governatori
+
+As with functional languages ("GOTO statement considered harmful")
+
+<!-- theme  : complexity -->
+<!-- subject:  
+<!-- A, E, C, E, C -->
+
+## Translation and dual maintenance
+
+Hadasch, van der Aa, van der Aalst
+
+<!-- theme  :                 -->
+<!-- subject -- practical use cases
+<!-- A, E, C, E -->
+
+<!-- theme  :                  -->
+<!-- subject: lack of adoption -->
+## Lack of adoption of compliance management frameworks
+
+<!-- A, E, C, E -->
+Even if research on compliance of business processes was initiated almost two decades ago (e.g. @governatoriComplianceCheckingBusiness2006 and @governatoriDetectingRegulatoryCompliance2008), adoption of the developed frameworks and methods has been slow. 
+In 2018 Hashmi and Governatori state that existing CMFs (Compliance Management Frameworks) are either prototypes or used for research purposes only @. 
+Indeed, the case studies in our sample (8) deal with the application of an individual tool @ () or method @bevilacquaBusinessProcessReengineering2012 (IDEF0), not with the integral application of a CMF.
+In @zasadaEvaluationComplianceRule2023 Zasada  
+
+## Useability of compliance languages
+
+Finally, we (wie) advocate for a more user-aware development of compliance languages which should consider a trade off between expressiveness, complexity and usability.
+
+Koncevics et al. @DBLP:journals/rigaacs/KoncevicsPGDBA17 : Comparative analysis of 19 Businiss Process Modeling Tools testing against predefined criteria. The criteria have been developed based on a literature study. The tools have been individually installed and tested.
+
+Hashmi and Governatori @hashmi2017norms : Comparative analysis of (19) CMFs for expresiveness (constructs and capabilities) against a classification of norm types. (evaluated 45 compliance checking approaches) - 7 CMFs are most mentioned.
+
+Zasada et al. @zasadaEvaluationComplianceRule2023 : Comparative analysis of 7 compliance rule languages which have been selected after a literature review. The languages are tested against common compliance requirements derived from real-world business processes. Complexity is measured using software engineering metrics.
+
+## Domain specific knowledge
+
+In the case of Vanderfeesten the concept is labeled a "PDM" (Product-Data-Model), is a workflow management approach "that builds on concepts that are part of a product oriented view on process optimization."[@ProductBasedDesignSupport2009, p. 1] It is focussed on processes that produce informational products.
+
+According to @lohmannComplianceDesignArtifactcentric2013, Artifact centric business processes "are not described as a sequence of tasks to be performed (i.e. imperatively), but from the point of view of the artifacts that are manipulated during the process (i.e. declaratively)" [@lohmannComplianceDesignArtifactcentric2013, p. 606].
+
+<!-- theme  : what does it mean?  -->
+<!-- subject text processing [vo] graphical language van der Aa [] detecting inconsistencies -->
+<!-- theme  : -->
+<!-- subject: Collaborative Business Process Management -->
+
+## Decentralization and Inter-organizational business processes
+
+Interorganizational work patterns
+
+Distributed system, Agents.
+
+In @viriyasitavatBlockchainbasedBusinessProcess2020 Viriyasitavat et. al. propose a blockchain-based business process as a service (BPaaS) model. Being a distributed secure technology, blockchain addresses the requirement that actors need to trust each other in a business process. Later, in @viriyasitavatBlockchainasaServiceBusinessProcess2023, the authors extend this model to a blockchain-as-a-service (BaaS) model.  
+In mendlingBlockchainsBusinessProcess2018 Mendling et al. [] 
+
+Three articles are about the use of blockchain for BPM @anjumBlockchainStandardsCompliance2017 and @mendlingBlockchainsBusinessProcess2018 and @viriyasitavatBlockchainasaServiceBusinessProcess2023. The latter is a systematic literature about blockchain technology applied to servicing business processes. Chapter V is about business process compliance. Chapter VI details various applications such as the use of smart contracts as a Service for Controls of business processes (p7). This concept is of interest to this review (RD1).
+
+Does the business process exist outside of the organization. xxx and yyy reference a category of business processes they label cross-organizational business processes. As the name implies ...
+On one hand of the spectrum there is a desire for governmental bodies to take into account (semi-)automated execution by companies. On the other side of the spectrum there is a "plea for instruments assessing the impact of policies on organizations prior to implementation" @gongPolicyImplementationBusiness2012. In the middle, presumably, is where the efforts are concentrated
+
+## Agility, flexibility  
+@kirKnowledgeintensiveAdaptiveBusiness2021 > "While conventional process models are based on data flows, agileBPM adopts a knowledge-based approach where references of the knowledge concepts are carried along the process"
+Bernardo []
+
+<!-- theme  :                -->
+<!-- subject -- logfiles XES -->
+
+# Discussion
+
+LPM (Large Process Models) Van der Aa.
+
+
+-->
+
+From Elicit, rewrite and filter out papers I don't have:
+
+## Design phase
+
+Aligning business processes with regulatory requirements to achieve compliance by design is a critical challenge for organizations (**bronnen** [],[],[]). Several approaches have been proposed to address this issue. These include developing comprehensive design-time compliance management frameworks (@elgammalBusinessProcessCompliance2014), synthesizing regulation-compliant business processes (Ghanbari Ghooshchi et al., 2021), and aligning compliance and monitoring requirements in dynamic business collaborations (Comuzzi, 2017). Researchers have also developed frameworks for compliance monitoring functionalities (@lyComplianceMonitoringBusiness2015) and normative requirements for regulatory compliance (@hashmi2017norms). Policy-enabled goal-oriented requirements engineering has been suggested as a method for integrating business requirements into process design (Decreus et al., 2010). Enterprise engineering approaches have been proposed to align business and IT strategies (Cuenca et al., 2011). Despite these advancements, challenges remain in managing business process compliance across design-time, run-time, and auditing phases, as well as in developing organizational and internal control-based compliance management frameworks (@hashmiAreWeDone2018).
+
+## Approaches for alignment
+
+A range of approaches have been proposed for aligning business processes with regulatory requirements. Rudzajs (2011) and Winter (2020) both emphasize the importance of linking regulations to business processes, with Rudzajs focusing on transformation and change management, and Winter introducing a natural language processing approach for compliance assessment. Becker (2012) provides a method for evaluating the practical relevance of compliance checking approaches, while Sadiq (@sadiqManagingRegulatoryCompliance2010) presents a comprehensive methodology for aligning business and control objectives, highlighting the role of business process management in driving regulatory compliance. These studies collectively underscore the need for systematic and technology-driven approaches to ensure compliance with regulatory requirements.
+
+(Sadiq et. al., 2015) present an overarching methodology for aligning business and control objectives. The chapter concludes with a discussion on the role of BPM as a driver for regulatory compliance and a presentation of open questions and challenges.
+
+<!--
+**Paper digest**
+All areas  
+Any time  
+Type: Paper  
+Query: (BPM or 'Business Process Management") and "Regulatory Compliance"  
+
+Related Work
+
+[1] Kevin D. Barber; Frank W. Dewhurst; R. L. D. H. Burns; J. B. B. Rogers;  "Business-process Modelling and Simulation for Manufacturing Management: A Practical Way Forward",   BUS. PROCESS. MANAG. J.,  2003.  (IF: 3)  
+[2] Ying Liu; Samuel Müller; Ke Xu;  "A Static Compliance-checking Framework for Business Process Models",   IBM SYST. J.,  2007.  (IF: 5)  
+[3] Ulrich Lang; Rudolf Schreiner;  "Managing Business Compliance Using Model-driven Security Management",  2008.  
+[4] Bruno de Moura Araujo; Eber A. Schmitz; Alexandre L. Correa; Antonio J. Alencar;  "A Method for Validating The Compliance of Business Processes to Business Rules",  2010.  (IF: 3)  
+[5] Marwane El Kharbili; Qin Ma; Pierre Kelsen; Elke Pulvermüller;  "CoReL: Policy-Based and Model-Driven Regulatory Compliance Management",   2011 IEEE 15TH INTERNATIONAL ENTERPRISE DISTRIBUTED OBJECT ...,  2011.  (IF: 3)  
+[6] Guido Boella; Marijn Janssen; Joris Hulstijn; Llio Humphreys; Leon van der Torre;  "Managing Legal Interpretation in Regulatory Compliance",  2013.  (IF: 3)  
+[7] Amal Elgammal; Tom Butler;  "Towards A Framework for Semantically-Enabled Compliance Management in Financial Services",  2014.  (IF: 3)  
+[8] Shazia Wasim Sadiq; Guido Governatori;  "Managing Regulatory Compliance in Business Processes",  2015.  (IF: 4)  
+[9] Patrick Delfmann; Michael Hübers;  "Towards Supporting Business Process Compliance Checking with Compliance Pattern Catalogues - A Financial Industry Case Study",   ENTERP. MODEL. INF. SYST. ARCHIT. INT. J. CONCEPT. MODEL.,  2015.  (IF: 3)  
+[10] Mustafa Hashmi; Guido Governatori; Moe Thandar Wynn;  "Normative Requirements for Regulatory Compliance: An Abstract Formal Framework",   INFORMATION SYSTEMS FRONTIERS,  2016.  (IF: 3)  
+
+Case studies describe the use of BPM in industry
+-->
+
+<!-- 
+Summary of the Related Work
+
+Business process modelling (BPM) and business‐process simulation (BPS) help to facilitate process thinking. (Barber et. al., 2003) suggest a practical way forward until hardware and software limitations are overcome.   As enterprises increasingly use business process management systems to automate their business processes, technologies to automatically check the compliance of process models against compliance rules are becoming important. (Liu et. al., 2007) present a method to improve the reliability and minimize the risk of failure of business process management systems from a compliance perspective.   This is because, especially with regulatory compliance, both business and government have to expect large financial and reputational losses if compliance cannot be ensured and demonstrated. (Lang et. al., 2008) illustrate the theory behind Model Driven Security for compliance, provide an improved and extended architecture, as well as a case study in the healthcare industry using the OpenPMF 2.0 technology.   Regulatory compliance of business operations and practices is increasingly becoming an area of great concern for management, costing tens of billions of dollars in compliance actions a year. (Araujo et. al., 2010) present a method for validating business processes with respect to the business rules.   In the discipline of business process management in particular, compliance is considered as an important driver of the efficiency, reliability and market value of companies. For this purpose (Kharbili et. al., 2011) contribute CoReL, a domain-specific modeling language for representing compliance requirements that has a graphical concrete syntax.   Legal Knowledge Management systems that combine repositories of legislation with legal ontologies can support the work of in-house compliance managers. (Boella et. al., 2013) extend the Legal Knowledge Management system Eunomos to deal with alternative interpretations of norms connecting it with Business Process Management systems.   (Elgammal et. al., 2014) propose a semantically-enabled compliance management framework. In the heart of the framework is an integrated semantic repository incorporating regulatory, business and compliance knowledge; i.e., CMKB.   (Sadiq et. al., 2015) present an overarching methodology for aligning business and control objectives. The chapter concludes with a discussion on the role of BPM as a driver for regulatory compliance and a presentation of open questions and challenges.   In the business process compliance management literature, (Delfmann et. al., 2015) find an abundance of approaches supporting business process compliance checking. With this objective of (Delfmann et. al., 2015) at making a step towards comprehensive catalogues of compliance rules that can be used as input for business process compliance checking approaches.   By definition, regulatory rules (in legal context called norms) intend to achieve specific behaviour from business processes, and might be relevant to the whole or part of a business process. (Hashmi et. al., 2016) present an abstract framework consisting of a list of norms and a generic compliance checking approach on the idea of (possible) execution of processes.
+
+How can businesses integrate compliance requirements into business process design?
+
+Businesses can identify relevant regulatory requirements through a comprehensive approach that involves understanding and analyzing various sources of compliance mandates. These sources include legislation and regulatory bodies (e.g., Sarbanes-Oxley and Basel II), standards and codes of practices (e.g., ISO 9001), and business partner contracts.
+
+regulatory compliance and legal compliance
+
+legislation and regulatory bodies
+
+....
+
+Goedertier and Vanthienen
+
+Logic ()
+
+Languages like BPMN-Q and LegalML
+
+Semantics /textual + @vanderaaComparingTextualDescriptions2017 and @yipSemanticallyEnabledApplications2012 and @kharbiliFrameworkSemanticBusiness2008
+
+@hashmiAreWeDone2018
+
+From Science Direct @holzmuller-laueImprovedComplianceBPMDriven2014, 
+
+Several publications (1,2,3) mention both compliance and conformance of business processes.
+Compliance is externally imposed and legally binding, focusing on meeting regulatory and legal requirements (source). Conformance is about meeting standards and specifications to ensure quality and reliability, which can be a voluntary process driven by internal or external standards (source). In the context of this literature we are interested in compliance. Compliance requires translation of external rules to internal business rules. For conformance the translation
+
+-->
+<!---
+Conformance refers to the act of adhering to a set of standards or requirements. It involves ensuring that a product, service, or system meets the specified expectations and performs as intended. Conformance can be viewed as a proactive approach to quality management, where the focus is on preventing defects and errors from occurring in the first place.
+
+Conformance often involves the use of quality management systems, such as ISO 9001, which provide a framework for organizations to establish and maintain a culture of quality. These systems typically involve a set of procedures and processes that are designed to ensure that products and services consistently meet customer requirements and comply with relevant regulations.
+
+....
+-->
+
+2024-08-10 Following Miles & Huberman (1994) we distinguish in the qualitative content analysis between two interrelated processes, reduction and conclusion. (source www.quad.de)
+
+Depending on the methodological approach*, reduction follows a more or less structured or less structured procedure. The common feature of these procedures is the classification or categorization of text sections. 
+
+In the process of conclusion we try to find typical and/or recurring configurations among the codes.
+
+*) Coding, summarizing, clustering, memoing, identify paterns and themes.
+
+https://www.uis.edu/learning-hub/writing-resources/handouts/learning-hub/synthesizing-research
+
+Type of synthesis: contrast, accumulate, causation, 
+
+
+
+
+# Conclusion {#sec-conclusion}
+
+## Summary of findings
+
+RQ: What are approaches for aligning business processes with regulatory requirements to achieve regulatory compliance by design?
+
+SQ1: How can businesses identify relevant regulatory requirements? 
+
+SQ2: How can businesses analyze which business processes are affected by changes in regulatory requirements?  
+
+SQ3: How can businesses integrate compliance requirements into business process design?  
+
+## Limitations
+
+The database searches resulted in a set of relevant articles for the subject of this review. Selecting a different set of databases would have resulted in a different set of relevant articles. The selection of databases was made from the databases available to us. We did not consider databases that require additional payment for access.
+
+It is also noted that search results may defer among different databases. If the content of two databases is identical, the same query run against both databases can yield different results. The differences stem, among others, from different search fields, different query languages, different API's and different search engines. Examples of notable differences are:
+
+- for WoS: the search results may differ depending on the subscription that is available to the user.
+- for SD: the search results may differ as query's are interpreted based on language heuristics ([source](https://service.elsevier.com/app/answers/detail/a_id/35970/supporthub/sciencedirect/)). Also, SD does not support wildcards.
+- for dblp: the *CompleteSearch* engine autocompletes search terms, see @bastTypeLessFind2006.
+- for arXiv: wildcards can not be used as the first character of a search term ([source](https://www.arxiv.org/multi?%2Ffind=Search/)). For example "*engineering" will trigger an error message.
+
+To assess the quality of the 21 identified articles a set of 4 indicators has been considered. There are many other indicators which can be used to assess the quality of an article. Changing the number of indicators and/or changing the selection of parameters could alter which full text articles are selected for the review.
+
+## Future research
+
+In follow-on research it maybe interesting to include openAIRE (Open Access Infrastructure for Research in Europe) as a data source. @schummBusinessProcessCompliance2010, p. 11 reference research that has been performed under the 2008-2011 [COMPAS](https://cordis.europa.eu/project/id/215175) research project funded by the EU and coordinated by the Technische Universitaet Wien. More information about the research output of these projects will be available via OpenAIRE. When OpenAIRE will be included as a data source we will also again include Zenodo. Zenodo was created as part of the OpenAIRE initiative.
+
+For reproducibility a future version of this literature review shall have the protocol altered. For commercial databases one and the same query can yield different results if it is run with two different licenses. This has been found to be the case with Web of Science. For the query used in this review the Vlerick Business School license of WoS yielded 42 hits while the Amsterdam University of Applied Sciences license of WoS yield 24 hits (to be included in appendix). It is assumed the average user does not have precise information of the licenses that Academic institutions hold. As such WoS is better not used in the early stages of the search. The protocol could instead dictate the use of open databases, such as OpenAlex, for the early stages of the search. Commercial databases would then be used in a later stage to get abstracts and full texts of selected articles that are not available from open databases.
+
+Finally, where it relates to compliance checks, in the literature there is a divide between "design time" and "run time". As the RQ of this research refers to \fbox{compliance by design}, future research may have more of different search terms to also filter research about "design time" compliance checking.
+
+## Dissemination strategy
+
+A subsequent version of this review will be part of the PhD work. The aim is to get three by-products out of this review:
+
+- A poster that explains this literature review process and its results to be presented on a research day.
+- A version of the software script that is installable and useable by somebody else.
+- An open access publication.
+
+<!--
+Workflow management system
+Business process management
+Legal compliance
+Regulatory compliance
+
+https://www.planetcompliance.com/legal-and-regulatory-compliance/
+
+[Compliance](https://thecontentauthority.com/blog/conformance-vs-compliance)
+[Conformance](https://thecontentauthority.com/blog/conformance-vs-compliance)
+
+Product Data Model (different source)
+Object centric process mining
+-->
+
+\newpage
+
+<!-- on the basis of 110 codes claude suggested 12 categories -->
+
+\fontsize{8}{9}\selectfont
+
+
+| Category | Items |
+|----------|-------|
+| 1. Regulatory Standards and Compliance Rules | SOX, BASEL, HIPAA, Anti-Money Laundering, IFRS, MiFID, GDPR, ISO 9001, Compliance Rules, Internal policies, SLA (Service Level Agreement) |
+| | |
+| 2. Compliance Management Approaches | Design-time compliance verification, Runtime compliance monitoring, Compliance Auditing, RCM (Regulatory Compliance Management), Compliance by design, Compliance management, Continuous auditing, Business process compliance (BPC) |
+| | |
+| 3. Business Process Modeling Languages and Notations | BPMN, WS-BPEL, UML, YAWL (Yet Another Workflow Language), Petri nets, GPMN (Goal-oriented Process Modeling Notation) |
+| | |
+| 4. Process Perspectives and Concepts | Control flow, Data, Time, Resources, The first hypothesis (process design perspectives), Inter-organizational |
+| | |
+| 5. Technologies and Systems | BPMS (Business Process Management Systems), LIMS (Laboratory Information Management Systems), Blockchain, BCT, PoET, Smart contract, Ethereum |
+| | |
+| 6. Modeling and Analysis Tools | ADONIS, ARIS Architect & Designer, AristaFlow, BizAgi, BonitaSoft, Enterprise Architect, CPN Tool, Cameo Business Modeler, Greta, Intalio BPMS, ITP Commerce, jBPM, Oracle Business Process Analysis Suite, Oryx, ProcessMaker Open Source, ProM Tools, TIBCO Business Studio, MS Visio, Visual Paradigm |
+| | |
+| 7. Frameworks and Methodologies | ADEPT, PCL, Planlets, agileBPM, SmartPM (Smart Process Management), Agile, AOSE (Agent-Oriented Software Engineering) |
+| | |
+| 8. Languages and Logic | NLP (Natural Language Processing), Compliance Request Language, Linear Temporal Logic, BPath, Promela, PENELOPE, Deontic logic |
+| | |
+| 9. Knowledge Representation and Semantics | Semantic Web, Ontology, Semantic Web Rule Language, Vocabularies |
+| | |
+| 10. Research and Development | COMPAS, OPENLAW, EU Cases, SLR (Systematic Literature Review), Usability studies, Research institutes (e.g., Hasso Plattner Institute, La Trobe LawTech) |
+| | |
+| 11. Metrics and Measurement | Halstead's well-known metrics, PDDL (Planning Domain Definition Language) |
+| | |
+| 12. User Interaction and Cognitive Aspects | Cognitive theory of multimedia learning (CTML), Directive explanations (DEs), Diagrammatic DEs, Textual DEs |
+
+: Categorization of 110 codes {tbl-colwidths="[35,65]"}
+
+
+\fontsize{10}{12}\selectfont
+
+\newpage
+
+\fontsize{8}{8}\selectfont
+
+|Filename |
+|---------|
+|Amantea - Business Process Modelling in Healthcare and ComplianceManagement: A Logical Framework.pdf|
+|||
+|Awad - 2010 - A compliance management framework for business process models.pdf|Design science|
+|||
+|Bernardo Junior and De Padua - 2023 - Toward agile Business Process Management Description of concepts and a proposed definition.pdf|
+|||
+|Bevilacqua et al. - 2012 - Business Process Reengineering of emergency management procedures A case study.pdf|
+|||
+|Corsius et al_2021_RegelSpraak.pdf|
+|||
+|Elgammal et al. - 2014 - Business Process Compliance Management An Integrated Proactive Approach.pdf|
+|||
+|Hadasch et al. - 2016 - The influence of directive explanations on users’ business process compliance performance.pdf|
+|||
+|Hashmi and Governatori - 2018 - Norms modeling constructs of business process compliance management frameworks a conceptual evaluat.pdf|
+|||
+|Hashmi et al. - 2018 - Are we done with business process compliance state of the art and challenges ahead.pdf|
+|||
+|Hashmi et al. - Legal Compliance Through Design Preliminary Results of a Literature Survey.pdf|
+|||
+|Holzmüller-Laue et al. - 2014 - Improved Compliance by BPM-Driven Workflow Automation.pdf|
+|||
+|Kir and Erdogan - 2021 - A knowledge-intensive adaptive business process management framework.pdf|
+|||
+|Koncevics et al. - 2017 - Comparative analysis of business process modelling tools for compliance management support.pdf|
+|||
+|Lohmann - 2013 - Compliance by design for artifact-centric business processes.pdf|
+|||
+|Ly et al_2015_Compliance monitoring in business processes.pdf|Information Systems|
+|||
+|Mendling et al. - 2018 - Blockchains for business process management-challe.pdf|
+|||
+|Ramezani et al. - 2011 - Separating compliance management and business proc.pdf|
+|||
+|Raucci et al. - 2020 - BPM perspectives to support ICSs Exploiting the integration of formal verifications into investment.pdf|
+|||
+|Sackmann et al. - 2018 - Using business process compliance approaches for compliance management with regard to digitization.pdf|
+|||
+|Van der Aa et al. - 2017 - Comparing textual descriptions to process models – The automatic detection of inconsistencies.pdf|
+|||
+|Van Der Aalst - 2018 - Spreadsheets for business process management Using process mining to deal with “events” rather than.pdf|
+|||
+|Vanderfeesten et al. - 2011 - Product-based workflow support.pdf|
+|||
+|Viriyasitavat - 2020 - Blockchain-based business process management (BPM) framework for service composition in industry 4.0.pdf|
+|||
+|Viriyasitavat et al. - 2023 - Blockchain-as-a-Service for Business Process Management Survey and Challenges.pdf|
+|||
+|Vo et al. - 2021 - Recognizing and Splitting Conditional Sentences for Automation of Business Processes Management.pdf|
+|||
+|Zasada et al. - 2023 - Evaluation of Compliance Rule Languages for Modelling Regulatory Compliance Requirements.pdf|
+
+: Documents included in the study (n=26) {#tbl-files tbl-colwidths="[100]"}
+
+\fontsize{10}{12}\selectfont
+
+\newpage
+# References
+

@@ -1,0 +1,45 @@
+# Concepts {.unnumbered}
+
+\fontsize{9}{10}\selectfont
+
+|Paper               |Concept                                                        |
+|--------------------|---------------------------------------------------------------|
+|Aa2017              |Linguistic Analysis, Information Retrieval Metrics \newline    |
+|Adamo2021           |Business Process Meta Models \newline                          |
+|Amantea222          |                                                               |
+|Bernardojunior2023  |Agile BPM                                                      |         
+|Bevilacqua2012      |Internal Emergency Plan (IEP), External Emergency Plan (EEP),Structured Analysis and Design Technique (SADT), Function Modeling Method (IDEF0) \newline|
+|Corsius2021         ||
+|Elgammal2014        |Compliance Request Language, Design-time Compliance Verification, Runtime Compliance Monitoring, Linear Temporal Logic, Compliance Management \newline|
+|Hadasch2016         |Directive Explanations (DEs), Diagrammatic DEs, Textual DEs, Business Process Compliance (BPC) performance \newline|
+|Hashmi2017          ||
+|Hashmi2018          |Compliance Management Framework (CMF), Compliance Checking Approach, Norms Modeling, Norm Linking, Level of Compliance Management \newline|
+|Holzmüller-Laue2014 |BPMN, Laboratory Automation, Laboratory Information Management System (LIMS), Business Process Execution Language (BPEL), Process Control Systems (PCS) \newline|
+|Kir2021             |Agile BPM|
+|Koncevics2017       ||
+|Lederer2019         |Agility Models for BPM|
+|Limam2021           ||
+|List2006            ||
+|Lohmann2013         ||
+|Lohmann2019         ||
+|Loreti2018          ||
+|Low2007             ||
+|Lux2013             ||
+|Mcdermid2003        ||
+|Mendling2018        ||
+|Poernomo2008        ||
+|Ramezani2011        |Compliance Management, |
+|Raucci2020          ||
+|Sackmann2018        ||
+|Singer2015          ||
+|Tchemeube2013       ||
+|Vanderaalst2003     ||
+|Vanderaalst2018     ||
+|Vanderfeesten2011   ||
+|Viriyasitavat2020   ||
+|Viriyasitavat2023   ||
+|Yang2008            ||
+|Yim2005             ||
+|Zasada2023          ||
+
+\fontsize{11}{12}\selectfont

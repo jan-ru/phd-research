@@ -1,0 +1,51 @@
+---
+title: "Untitled"
+format: html
+
+include-in-header: 
+      text:
+        \usepackage{imakeidx, bibentry, scrlayer-scrpage, multicol}
+        \rohead{}
+        \lofoot{}
+
+
+---
+
+
+Further concepts to be clearly defined:
+
+### Legal compliance
+
+In her thesis "Understanding non-compliance" [@ramezanitaghiabadiUnderstandingNoncompliance2017], Ramezani "improving process compliance, i.e., the ability of an organization to follow legal and contractual constraints in their daily operation".
+In figure 1.2 it is shown that "Standards", "Laws", "Internal controls", "Policies", "Regulations" en "Contractual Obligations" are all input to a repository of "Compliance constraints".
+
+### Regulatory compliance
+
+[Legal and Regulatory Compliance](https://www.planetcompliance.com/legal-and-regulatory-compliance/)
+
+[Compliance](https://thecontentauthority.com/blog/conformance-vs-compliance) and
+[Conformance](https://thecontentauthority.com/blog/conformance-vs-compliance)
+
+Conformance refers to the act of adhering to a set of standards or requirements. It involves ensuring that a product, service, or system meets the specified expectations and performs as intended. Conformance can be viewed as a proactive approach to quality management, where the focus is on preventing defects and errors from occurring in the first place.
+
+Conformance often involves the use of quality management systems, such as ISO 9001, which provide a framework for organizations to establish and maintain a culture of quality. These systems typically involve a set of procedures and processes that are designed to ensure that products and services consistently meet customer requirements and comply with relevant regulations.
+
+Product Data Model (source)
+
+Product Data Model (different source)
+
+Object centric process mining
+
+## Next steps
+
+To be discussed on 28/11/2023:
+
+- merge search results into one bibtex file?
+- To be added still:
+- OpenAlex [@priemOpenAlexFullyopenIndex2022]
+
+## Literature
+
+Reference publish or perish software
+The dblp team: dblp computer science bibliography. Monthly snapshot release of
+    November 2023. [monthly snapshot](https://dblp.org/xml/release/dblp-2023-11-01.xml.gz)
