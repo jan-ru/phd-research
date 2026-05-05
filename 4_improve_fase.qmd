@@ -1,0 +1,74 @@
+---
+title: "Improve-fase"
+---
+
+In de definitiefase is er 
+
+In het vorige hoordstuk zijn er __ variabelen geïdentificeerd die mogelijk van invloed zijn op de taktijd.
+Door voor elk van deze variabelen de correlatiecoefficiënt met de onuit te rekenen is gekeken naar het relatieve belang van deze __ variabelen.
+De variabelen waarbij de correlatiecoefficient lager uitviel dan x.x zijn buiten beschouwing gelaten.
+
+
+Lean technieken zijn itteratief toepasbaar. In eerste instantie is in de analysefase alleen gekeken naar:
+1 afhankelijke variabele (taktijd) en 2 onafhankelijke variabelen (blok en klas).
+
+Starttijd, tussentijdse voortgang en afronding.
+
+
+De samenvatting van de analyses staat in bijlage X.
+
+
+## Mogelijke oplossingen
+
+Methode om oplossingen te genereren:
+De variabelen waarbij de correlatiecoefficient hoger uitviel dan x.x zijn aangemerkt als relevante invloedsfactoren.
+In het vorige 
+
+- Eerder beginnen
+- Feedback geven (inhoud, proces, voortgang)
+- Studenten moeten hun eigen voortgan kunnen zien
+- Docenten moeten de voortgang van studenten kunnen zien
+
+## Genereren van oplossingen
+
+Indien de e-learning niet af is mag je geen examen doen.
+
+Indien er geen voortgang is op de e-learning krijg je geen feedback. V.w.b. het geven van feedback in Brightspace is het het meest efficient alle groepen in één keer van feedback te voorzien. Het werkt verstorend om een groep op een later tijdstip, als zij bij zijn met de e-learning, nog van feedback te moeten voorzien.
+
+Dicht aansluiten bij de e-learning en dicht aansluiten bij de andere vakken in de module (grafische weergave).
+
+Reference "carrot & cake"
+
+Gezien worden ...
+
+"Negative Brainstorming"
+"Ranking"
+
+biblio 
+
+
+## Korte termijn oplossing
+
+Benoemen dat er momenteel meerdere interpretaties zijn:  
+- De e-learnings moeten af voor het einde van het blok
+- De e-learnings moeten af voor het examen
+- De e-learnings onderdelen moeten af voor het maken van het betreffende deelproduct
+
+- Vaste feedback momenten inplannen, zodra het rooster bekend is. Aan de hand van het lesplan kunnen ook de feedback momenten worden ingepland.
+- Feedback schriftelijk in Brightspace geven voor de groepen die deelproducten tijdig hebben ingeleverd.
+- In de klas aan de groepjes vragen of er vragen zijn over de feedback.
+- De belangrijkste punten van de feedback klassikaal herhalen zodat studenten ook wat kunnen leren van de feedback die anderen hebben gekregen.
+- Grafische weergave zodat duidelijk zichtbaar is waar we staan in de module en wat er nog moet gebeuren.
+
+Afstemmen met de docenten van de andere vakken dat de grafische weergave aansluit.
+Rooster overnemen in grafische weergave zodat voortgang duidelijk zichtbaar is.
+
+## Implementatieplan
+
+
+plaatje van een kalender (zoals voorbereiding jaarverslag) blok 1, blok 3
+Het docenten team '24-'25 bestaat grotendeels uit dezelfde docenten als voorgaand jaar.
+
+Doelstelling (herzien)
+
+Wie, wat, wanneer, waar, hoe

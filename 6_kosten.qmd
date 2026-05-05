@@ -1,0 +1,28 @@
+# Kosten
+
+Aanname 1: De kosten van de module zijn afgerond €70.000. Deze kosten zijn als volgt berekend:
+
+In 2023 realiseerde de HvA een omzet van €542,7 miljoen (2022: €513,5 miljoen) en een netto resultaat van €2,6 miljoen (2022: €13,2 miljoen) [^1]. De kostenbasis van de HvA was in 2023 daarmee €545,1 miljoen (2022: €500,3 miljoen). In 2022 studeerden er 44.634 studenten (2022: 46.928 studenten) aan de HvA. De kosten per student zijn daarmee €12.213 per jaar (2022: €10.661 per jaar). Deze gegevens staan herhaald in onderstaande tabel. 
+
+|--------------|------------|-----------------|----------------|------------------------|
+| **Jaar**     | **Omzet**  | **Kostenbasis** | **Studenten**  | **Kosten per student** |
+|--------------|------------|-----------------|----------------|------------------------|
+| 2022         | €513,5 mln | €500,3 mln      |  46.928        |  €10.661 per jaar      |
+| 2023         | €542,7 mln | €522,7 mln      |  44.634        |  €12.213 per jaar      |
+|              |            |                 |                |                        |
+| (2022+2023)/2| €528,1 mln | €511,5 mln      |  44.634        |  €11.437 per jaar      |
+|--------------|------------|-----------------|----------------|------------------------|
+tabel xxx.
+
+Een regulier studiejaar bestaat uit 4 blokken. Uitgaande van de gemiddelde kosten over 2022 en 2023 zijn de koster per student €11.437/4 = €2.859 per blok. Een klas bestaat uit 20 tot 25 studenten. De kosten van een klas/blok liggen daarmee afgerond tussen de €57 duizend en €71 duizend.
+
+De module Proces & Risico bestaat uit de vakken Proces (45%), Risico (45%) en Persoonlijke Ontwikkeling (10&). Aangenomen wordt dat 45% van de kosten van 1 blok/klas toe te wijzen zijn aan het vak Operations. Deze aanname is gebasseerd op het feit dat Operations 45% meetelt in het eindcijfer. De 45% bestaat uit 30% beroepsproduct en 15% kennistoets. 45% van €66.625 is €29.881, afgerond €30.000
+
+![Beoordeling Module](./static/beoordeling.jpg){fig-align="left"}
+
+[^1]: Hogeschool van Amsterdam, Jaarverslag 2023, blz. 102
+<!--
+##Code
+
+##Data
+-->

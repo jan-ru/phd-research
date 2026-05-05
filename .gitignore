@@ -1,0 +1,14 @@
+/.DS_Store
+/.quarto
+/data
+/lib
+/lss.code-workspace
+/output
+/static
+/notebooks
+/temp.yaml
+/.quarto/
+.gitignore
+*.ipynb
+*.xlsx
+*.pdf
