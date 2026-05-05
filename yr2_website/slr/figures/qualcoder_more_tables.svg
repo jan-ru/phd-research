@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800">
+  <!-- Entities -->
+  
+  <!-- project -->
+  <rect x="50" y="50" width="120" height="60" fill="lightblue" stroke="black" />
+  <text x="110" y="85" text-anchor="middle" font-weight="bold">project</text>
+  
+  <!-- source -->
+  <rect x="250" y="50" width="120" height="60" fill="lightgreen" stroke="black" />
+  <text x="310" y="85" text-anchor="middle" font-weight="bold">source</text>
+  
+  <!-- annotation -->
+  <rect x="450" y="50" width="120" height="60" fill="palegreen" stroke="black" />
+  <text x="510" y="85" text-anchor="middle" font-weight="bold">annotation</text>
+  
+  <!-- code_name -->
+  <rect x="450" y="150" width="120" height="60" fill="lightyellow" stroke="black" />
+  <text x="510" y="185" text-anchor="middle" font-weight="bold">code_name</text>
+  
+  <!-- code_text -->
+  <rect x="650" y="150" width="120" height="60" fill="lightpink" stroke="black" />
+  <text x="710" y="185" text-anchor="middle" font-weight="bold">code_text</text>
+  
+  <!-- code_cat -->
+  <rect x="850" y="150" width="120" height="60" fill="lightgray" stroke="black" />
+  <text x="910" y="185" text-anchor="middle" font-weight="bold">code_cat</text>
+  
+  <!-- cases -->
+  <rect x="50" y="250" width="120" height="60" fill="lightsalmon" stroke="black" />
+  <text x="110" y="285" text-anchor="middle" font-weight="bold">cases</text>
+  
+  <!-- attribute_type -->
+  <rect x="250" y="250" width="120" height="60" fill="lightcyan" stroke="black" />
+  <text x="310" y="285" text-anchor="middle" font-weight="bold">attribute_type</text>
+  
+  <!-- attribute -->
+  <rect x="450" y="250" width="120" height="60" fill="plum" stroke="black" />
+  <text x="510" y="285" text-anchor="middle" font-weight="bold">attribute</text>
+  
+  <!-- Relationships -->
+  
+  <!-- annotation to source -->
+  <path d="M450 80 H370" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="410" y="70" text-anchor="middle">annotates</text>
+  
+  <!-- code_name to code_cat -->
+  <path d="M570 180 H850" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="710" y="170" text-anchor="middle">belongs to</text>
+  
+  <!-- code_text to code_name -->
+  <path d="M650 180 H570" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="610" y="170" text-anchor="middle">refers to</text>
+  
+  <!-- code_text to source -->
+  <path d="M710 150 V80 H370" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="540" y="70" text-anchor="middle">associated with</text>
+  
+  <!-- attribute to attribute_type -->
+  <path d="M450 280 H370" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="410" y="270" text-anchor="middle">has type</text>
+  
+  <!-- attribute to source -->
+  <path d="M510 250 V110" stroke="black" fill="none" marker-end="url(#arrowhead)" />
+  <text x="520" y="180" text-anchor="start">describes</text>
+  
+  <!-- Arrow definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" />
+    </marker>
+  </defs>
+</svg>

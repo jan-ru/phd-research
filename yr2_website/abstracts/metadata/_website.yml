@@ -1,0 +1,26 @@
+# Changing the website sidebar does not work (yet)
+# Sidebar ID and sidebar title don't work (yet)
+website:
+  title: Abstracts
+
+  navbar:
+    logo: /static/book.jpg
+    right:
+#        - text: "Slides"
+#          href: about.qmd#slides          
+    - text: "SLR"
+      href: page_01_slr.qmd
+    - text: "Abstracts"
+      href: index.html
+    - text: "Scripts"
+      href: ./scripts/index.html
+    - icon: github
+      href: https://github.com/jan-ru/yr2_abstracts
+
+  sidebar:
+    id: _101
+    title: "Hello"
+    style: "docked"
+    search: true
+    contents:
+      - index.qmd

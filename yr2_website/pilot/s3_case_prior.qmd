@@ -1,0 +1,124 @@
+---
+title: ""
+subtitle: "Prospects for Mini Case Study"
+date: "05/11/2023"
+date-format: "DD/MM/YYYY"
+date-modified: "05/11/2023"
+author:
+  - name: Jan-Ru Muller
+    orcid: 0000-0003-1689-0557
+    email: j.r.muller@hva.nl
+    affiliations:
+      - name: Amsterdam University of Applied Sciences
+        address: Fraijlemaborg 133
+        city: Amsterdam
+        postal-code: 1102 CV
+      - name: Vlerick Business School
+        address: Reep 1
+        city: Ghent
+        postal-code: 9000
+abstract: ""
+format:
+  pdf:
+    cite-method: citeproc
+    include-in-header: 
+      text:
+        \usepackage{imakeidx, bibentry}
+toc: false
+toc-depth: 2
+bibliography: MyLibrary.bib
+keywords: modelling languages, controlled natural language
+
+---
+
+# Mini Case Study (I)
+
+Since the call on 18/10/2023 I have identified 3 prospects where potentially an initial mini case study can be performed with respect to:
+
+RQ-1: What are approaches for aligning business processes with regulatory requirements to achieve regulatory compliance by design?
+
+### MedTech Startup
+
+[Praxasense](https://praxasense.com/) is a startup developing a heart-rhythm monitorig device. The company is a spin-off of the TU Delft. It was founded in 2019 and it employees 10 people.
+
+Address: Molengraaffsingel 12, 2629 JD Delft.
+Contact: Leonard Moonen (CEO)
+
+Advantage: the company is small and I would have full access to the team preparing for certification (ISO 13485). ISO 13485 is a norm based on ISO9001 that all companies producing medical equipment need to be compliant with.
+
+Disadvantage: the company is an R&D company that is presently not regulated yet as there are no commercial activities.
+
+### Financial Institution
+
+[Rabobank](https://www.rabobank.com) is one of three large banks in the Netherlands. Rabobank exists since 1972. It employs 43 thousand people. 
+
+Contact: Eiso Bos (Global Head Financial Economic Crime Governance, Risk & Change)
+Address: Croeselaan 18, 3521 CB Utrecht
+
+Advantage: the Rabobank is a well known name (in NL). Performing a mini case study well may lead to doing case studies with other financial institutions.
+
+Disadvantage: I may have limited access to my contact. Also the main processes (of interest to the bank) are likely about KYC (know your customer) and AML (anti money laundering).
+
+Note: if other cases are situated in the same (banking) sector, further contacts are [AFM](https://www.afm.nl/) (Autoriteit Financiele Markten) and [NVB](https://www.nvb.nl/) (Nederlandse Vereniging van Banken).
+
+### Housing Association
+
+[Laurentius](https://www.laurentiuswonen.nl/) is a housing association bases in Breda. They rent and maintain some 8.300 real estate objects.
+
+Possible contact: Paul van Roosmalen (CEO)
+
+Advantage: Two advantages are 1) an advanced data exchange with the government and 2) a possible link with CO2 emissions. Housing Associations are highly regulated in the Netherlands. In September 2022 an covenant has been signed relating to further improve the information exchange with the government (system-to-system) based on SBR (XBRL).
+
+Disadvantage: I have not yet been in contact with a Laurentius, so no visibility about the timeline yet. 
+
+Note: if other cases are situated in the same (housing) sector, further contact is [AEDES](https://aedes.nl/) (vereniging van woningcooperaties).
+
+## Concluding remarks
+
+Short term most progress can likely be made in a smaller (less complex) organisation?
+
+Longer term the housing association sector can provide for interesting case studies. The information exchange with the government entails more than actual financial data. Next to actual financial data also planning data is exchanged. A sector wide taxonomy has been defined (information model).
+
+\newpage
+
+### Follow-up
+
+Contact persoon xbrl amsterdam
+
+Overzicht stroomverdelers
+
+Voorbeeld PhD Eindhoven (KUL)
+
+To watch: [arcrole](https://www.arcrole.com/) in Vlaardingen
+
+Thauris Sebastiaan Bol
+
+aedes: woningbouwcorporatie
+
+\newpage
+
+# Mini Case Study (II)
+
+After discussion we settled on the following:
+
+- MedTech: not to pursue this prospect as the organization is only in the early stages of applying BPM.
+- Financial Institution: maybe of interest as certain parts of the organisation will likely be more advanced in the application of BPM then other parts of the organisation. This may provide for an opportunity to contrast two parts of the organisation.
+- Housing Association: maybe of interest as a semi-public organisation. We concluded that semi-public organisations maybe ahead of private organisations in implementing new regulatory requirements.
+
+### Nutsbedrijf (engels)
+
+## Previous version: Mini Case Study - Status 28/11/2023
+
+Since the call on 18/10/2023 I have identified 3 prospects where potentially an initial mini case study can be performed with respect to:
+
+RQ-1: What are approaches for aligning business processes with regulatory requirements to achieve regulatory compliance by design?
+
+**MedTech Startup**
+
+[Praxasense](https://praxasense.com/) is a startup developing a heart-rhythm monitorig device. The company is a spin-off of the TU Delft. It was founded in 2019 and it employees 10 people.  
+Contact: Leonard Moonen (CEO)  
+Address: Molengraaffsingel 12, 2629 JD Delft (NL).
+
+Advantage: the company is small and I would have full access to the team preparing for certification (ISO 13485). ISO 13485 is a norm based on ISO9001 that all companies producing medical equipment need to be compliant with.
+
+Disadvantage: the company is an R&D company that is presently not regulated yet as there are no commercial activities.

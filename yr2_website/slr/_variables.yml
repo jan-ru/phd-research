@@ -1,0 +1,16 @@
+version: 0.4
+
+email:
+  info: janru.muller@edu.vlerick.com
+  support: support@example.com
+
+literature:
+  other_sources: 6
+  database_searches: 115
+  total_records: 121
+  total_excluded: 98
+  journal_articles: 23
+  filtered_abstracts: 2
+  fulltexts_eligible: 21
+  filtered_fulltexts: 12
+  fulltexts_included: 26

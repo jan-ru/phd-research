@@ -1,0 +1,28 @@
+format:
+  pdf:
+    papersize: a4
+    documentclass: article
+    top-level-division: section
+    number-sections: true
+    number-depth: 3
+    toc: true
+    toc-depth: 3
+    number-offset: [1]
+    lof: false
+    lot: false
+    latex-output-dir: output
+    mermaid:
+      theme: neutral
+    cite-method: citeproc
+    link-citations: true
+    link-bibliography: true
+    include-in-header:
+      text:
+        \usepackage{imakeidx, bibentry, multicol setspace}
+        \setstretch{1.5}
+        \rohead{}
+        \lofoot{}
+
+  html: 
+    mermaid:
+      theme: neutral

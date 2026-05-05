@@ -1,0 +1,77 @@
+# Search Strings Used
+
+Did we miss searching for "compliance by design"? Did we miss searching for "inter organizational processes"?  
+In practice the term "workflow management system" is used in financial institutions (source: Mark Muyres).
+
+Web of Science:
+
+(TI=("business process" management or BPM) AND (AB=(compliance) OR KP=(compliance))) OR (TI=("business process" management or BPM) AND (AB=(regulat*) OR KP=(regulat*))) OR (TI=("business process *engineering") AND (AB=(compliance) OR KP=(compliance))) OR (TI=("business process *engineering") AND (AB=(regulat*) OR KP=(regulat*)))
+
+DBLP:
+- "business process management" compliance
+- "business process management" regulat*
+- "business process *engineering" compliance
+- "business process \*engineering" and regulat*
+
+ScienceDirect:
+title="business process management" and tka=compliance or regulation or regulatory or engineering or reengineering or design
+
+Zenodo:  
++title:"business process management" +regulat* OR compliance +resource_type.type:publication
+
+# Partial datamodel Qualcoder sqlite database {.appendix}
+
+![Qualcoder Datamodel](figures/qualcoder_datamodel.svg){#fig-qualcoder height="70%" width="70%"}
+
+The diagram depicts that segments of texts (file_text_items) of files (fid) are coded. One or more such text segments pertain to a code. Codes are in the code_name table, among others they have an id (code_name.cid) and a name (code_name.name). One or more codes pertain to a category. Categories are in the code_cat table, among other they have an id (cat_table.id) and a name (cat_table_name).
+
+# Alternate categorization
+
+<!--Asking claude.ai for a grouping provides for a second possible structure. 
+First I performed an export from qualcoder of the content in the cat_name table.
+Then in excel I deleted all columns except for the name column.
+Then I queried claude.ai that came up with this table (would be nicer to put it in a script)
+
+- Consider the list of codes in the attachment. can you propose a way to categorize these codes in a maximum of 10 categories?
+- If you can choose both categories and subcategories, as wel as the number of each, what would the code categorization then be? -->
+
+\fontsize{8}{9}\selectfont
+
+| Category | Subcategory | Codes |
+|----------|-------------|-------|
+| 1. Regulatory Framework | 1.1 Financial Regulations | SOX, BASEL, IFRS, MiFID |
+| | 1.2 Data Protection and Privacy | GDPR |
+| | 1.3 Healthcare Regulations | HIPAA |
+| | 1.4 Quality Management | ISO 9001 |
+| | |
+| 2. Compliance Concepts | 2.1 Core Concepts | Compliance, Compliance management, Internal policies, Compliance Rules |
+| | 2.2 Agreements and Auditing | SLA, Continuous auditing |
+| | |
+| 3. Process Modeling and Analysis | 3.1 Modeling Languages and Notations | BPMN, UML, YAWL |
+| | 3.2 Analysis Components | Control flow, Data flow, Halstead's metrics |
+| | 3.3 Management Systems | BPMS, LIMS |
+| | |
+| 4. Compliance Verification and Monitoring | 4.1 Verification Approaches | Design-time compliance verification, Runtime compliance monitoring, Compliance auditing |
+| | 4.2 Specification Languages | Compliance Request Language, Linear Temporal Logic, BPath |
+| | |
+| 5. Technology and Tools | 5.1 Natural Language Processing | NLP |
+| | 5.2 Semantic Technologies | Semantic Web, Semantic Web Rule Language, Ontology |
+| | 5.3 Blockchain and Smart Contracts | Blockchain, Smart contracts, Ethereum, BCT, PoET |
+| | |
+| 6. Programming and Specification Languages | 6.1 Process Execution Languages | WS-BPEL, PENELOPE |
+| | 6.2 Verification Languages | Promela, PCL |
+| | 6.3 Planning Languages | PDDL (Planning Domain Definition Language)|
+| | |
+| 7. Research and Development | 7.1 Research Institutions | Hasso Plattner Institute, Institute of Law and Technology (Barcelona), La Trobe LawTech, Institute of Automation (Rostock) |
+| | 7.2 Research Projects | COMPAS, OPENLAW |
+| | 7.3 Methodologies | Agile, AOSE, ADEPT, SmartPM, Planlets |
+| | |
+| 8. Case Studies and Applications | 8.1 Financial Scandals | Enron, WorldCom, AIG, Parmalat |
+| | 8.2 Inter-organizational Systems | Inter-organizational |
+| | |
+| 9. Emerging Concepts and Technologies | 9.1 Advanced Compliance Techniques | SLR |
+| | 9.2 Future Research Areas | EU Cases |
+
+: Coding table {tbl-colwidths="[30,30,40]"}
+
+\fontsize{10}{12}\selectfont
