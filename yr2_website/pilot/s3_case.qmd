@@ -37,7 +37,6 @@ After discussion (online: 28/11/2023) about the Mini Case Study document (append
 
 - MedTech: not to pursue this prospect as the organization is only in the early stages of applying BPM.
 - Financial Institution: maybe of interest as certain parts of the organisation will likely be more advanced in the application of BPM then other parts of the organisation. This may provide for an opportunity to contrast two parts of the organisation.
-- Housing Association: maybe of interest as a semi-public organisation. We concluded that semi-government and/or semi-public organisations maybe ahead of private organisations in implementing new regulatory requirements.
 
 ### Alliander
 
@@ -62,12 +61,6 @@ After explaining my thesis subject to Huib Klamer (ex [VNO-NCW](https://www.vno-
 [^3]: HvA emailbox: 12/12/2023
 [^4]: HvA emailbox: 03/01/2024
 [^5]: HvA emailbox: 07/02/2024
-
-### Housing Association
-
-No progress has been made on making contact with anybody at a housing association. I did sent an enquiry[^6] to Jim Schuyt (ex [de Alliantie](https://www.de-alliantie.nl/over-de-alliantie/)), but received no response. I will pursue getting in contact with a housing association after finishing the mini case study. It can be of interest to compare a financial service company (private sector) with a semi-public company (such as a utility company or a housing association).
-
-[^6]: gmail emailbox: 22/11/2023
 
 ### About the case
 
@@ -198,23 +191,6 @@ Address: Croeselaan 18, 3521 CB Utrecht (NL)
 Advantage: the Rabobank is a well known name (in NL). Performing a mini case study well may lead to doing case studies with other financial institutions.
 
 Disadvantage: I may have limited access to my contact. Also the main processes (of interest to the bank) are likely about KYC (know your customer) and AML (anti money laundering).
-
-**Housing Association**
-
-[Laurentius](https://www.laurentiuswonen.nl/) is a housing association bases in Breda. They rent and maintain some 8.300 real estate objects.
-Possible contact: Paul van Roosmalen (CEO)
-
-Advantage: Two advantages are 1) an advanced data exchange with the government and 2) a possible link with CO2 emissions. Housing Associations are highly regulated in the Netherlands. In September 2022 a covenant has been signed relating to further improve the information exchange with the government (system-to-system) based on SBR (XBRL).
-
-Disadvantage: I have not yet been in contact with a Laurentius, so no visibility about the timeline yet.
-
-Note: if other cases are situated in the same (housing) sector, further contact is [AEDES](https://aedes.nl/) (vereniging van woningcooperaties).
-
-**Concluding remarks**
-
-Short term most progress can likely be made in a smaller (less complex) organisation?
-
-Longer term the housing association sector can provide for interesting case studies. The information exchange with the government entails more than actual financial data. Next to actual financial data also planning data is exchanged. A sector wide taxonomy has been defined (information model) that facilitates inter-organisation business processes.
 
 \newpage
 
