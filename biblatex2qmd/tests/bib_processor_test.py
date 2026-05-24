@@ -14,7 +14,7 @@ Make sure the bib_processor.py file is in the same directory as this test file.
 
 import pytest
 from pathlib import Path
-from lib.bib_processor import extract_biblatex_info, process_entries, validate_biblatex_file
+from biblatex2qmd.bib_processor import extract_biblatex_info, process_entries, validate_biblatex_file
 
 @pytest.fixture(scope="function")
 def unique_output_dir(tmp_path_factory):

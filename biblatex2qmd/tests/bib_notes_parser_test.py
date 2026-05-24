@@ -1,5 +1,5 @@
 import pytest
-from lib.bib_notes_parser import parse_note, contains_tags, process_entries , print_parsed_notes, print_statistics
+from biblatex2qmd.bib_notes_parser import parse_note, contains_tags, process_entries, print_parsed_notes, print_statistics
 
 # lib/tests/bib_notes_parser_test.py
 

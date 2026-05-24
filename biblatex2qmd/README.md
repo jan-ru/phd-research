@@ -29,7 +29,7 @@ pip install biblatex2qmd
 Here's a basic example of how to use BibLaTeX Processor:
 
 ```python
-from biblatex_processor import process_entries
+from biblatex2qmd.bib_processor import process_entries
 
 input_file = 'path/to/your/bibfile.bib'
 output_directory = 'path/to/output/directory'
