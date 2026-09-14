@@ -15,7 +15,7 @@ build-backend = "hatchling.build"
    ]
    keywords = ["bib", "latex", "processor"]
    dependencies = [
-       "bibtexparser<2",
+       "bibtexparser<3",
    ]
    requires-python = ">=3.9"
 dynamic = ["version"]
