@@ -34,7 +34,8 @@ quarto render
 
 ## Repository
 
-- There is no CI. Dependabot checks the Python dependencies of `biblatex2qmd` weekly
+- There are no CI workflows and no tests run on pull requests. GitHub code scanning (CodeQL,
+  default setup) analyses the Python and JavaScript, and Dependabot checks the Python dependencies of `biblatex2qmd` weekly
   ([`.github/dependabot.yml`](.github/dependabot.yml)).
 - Licences differ per project: `biblatex2qmd` and `yr2_website/slr` are MIT; `yr2_website` and
   `yr2_website/abstracts` are CC BY 4.0. See the `LICENSE` file in each directory.
