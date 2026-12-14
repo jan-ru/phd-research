@@ -1,8 +1,8 @@
 # phd-research
 
 Research material from my PhD work, gathered in one repository. Each top-level directory is a
-separate project that used to live in its own repository and was brought in with `git subtree`,
-so its history is kept.
+separate project that used to live in its own repository and was brought in with `git subtree`
+as one squashed commit, so its earlier history is in the original repository, not here.
 
 | Directory | What it is | Built with |
 |---|---|---|
